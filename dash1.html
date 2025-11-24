@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GTM Dashboard — PROHUMAN DIGITAL</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Founder-ready GTM dashboard one-pager: signal metrics, interactive demo, and pilot terms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0B0F1A; --card:#121827; --border:#1F2937;
+      --text:#E5E7EB; --muted:#94A3B8; --accent:#4F46E5;
+      --success:#22C55E; --warning:#F59E0B; --danger:#EF4444;
+    }
+    *{ box-sizing:border-box; }
+    body{ margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; color:var(--text); background:var(--bg); }
+    a{ color:var(--accent); text-decoration:none; }
+    .wrap{ max-width:1120px; margin:0 auto; padding:24px; }
+    .card{ background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; }
+    .grid{ display:grid; gap:16px; }
+    .grid-3{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .grid-2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .pill{ display:inline-block; padding:6px 10px; border-radius:999px; background:#0F172A; font-size:12px; color:var(--muted); border:1px solid var(--border); }
+    .h1{ font-weight:700; font-size:32px; margin:8px 0 16px; }
+    .h2{ font-weight:700; font-size:20px; margin:8px 0 12px; }
+    .muted{ color:var(--muted); }
+    .cta{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+    .btn{ padding:10px 14px; border-radius:10px; font-weight:600; border:1px solid #262b3a; }
+    .btn-primary{ background:var(--accent); color:#fff; border:none; }
+    .btn-outline{ background:transparent; color:var(--text); }
+    .kpi{ font-weight:700; font-size:26px; }
+    .tag{ font-size:12px; color:var(--muted); }
+    .status{ display:flex; align-items:center; gap:8px; }
+    .dot{ width:10px; height:10px; border-radius:50%; background:var(--success); }
+    .dot.warn{ background:var(--warning); }
+    .dot.danger{ background:var(--danger); }
+    .table{ width:100%; border-collapse:collapse; }
+    .table th,.table td{ padding:10px; border-bottom:1px solid var(--border); text-align:left; font-size:14px; }
+    .mini{ font-size:12px; color:var(--muted); }
+    .footer{ margin:28px 0 60px; text-align:center; color:var(--muted); font-size:13px; }
+    @media (max-width:860px){ .grid-3,.grid-2{ grid-template-columns:1fr; } .h1{ font-size:26px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Hero -->
+    <div class="card">
+      <span class="pill">PROHUMAN DIGITAL • Mapping the Future of Digital Intelligence</span>
+      <h1 class="h1">GTM Dashboard</h1>
+      <p class="muted">Founder-ready signals for product-market fit, hiring velocity, and fundraising readiness—built for quick scan and shareability.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#interactive">Open demo</a>
+        <a class="btn btn-outline" href="#pilot">Pilot terms</a>
+        <a class="btn btn-outline" href="#workflow">Founder cadence</a>
+      </div>
+    </div>
+
+    <!-- Signal metrics -->
+    <div class="grid grid-3" style="margin-top:16px;">
+      <div class="card">
+        <div class="tag">Activation uplift</div>
+        <div class="kpi">+28%</div>
+        <p class="muted">From structured GTM experiments in 6 weeks.</p>
+        <div class="mini">Target ≥15% for pilot success.</div>
+      </div>
+      <div class="card">
+        <div class="tag">Hiring cycle time</div>
+        <div class="kpi">-35%</div>
+        <p class="muted">Role scorecards + standard tech challenge.</p>
+        <div class="mini">Target ≥25% reduction.</div>
+      </div>
+      <div class="card">
+        <div class="tag">Investor responsiveness</div>
+        <div class="kpi">3×</div>
+        <p class="muted">Narrative demo + traction dashboard.</p>
+        <div class="mini">Bi-weekly updates recommended.</div>
+      </div>
+    </div>
+
+    <!-- Interactive demo -->
+    <div id="interactive" class="grid grid-2" style="margin-top:16px;">
+      <div class="card">
+        <h2 class="h2">PMF experiment tracker</h2>
+        <table class="table">
+          <thead>
+            <tr><th>Experiment</th><th>Status</th><th>Lift</th><th>Owner</th><th>Next</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>DevRel launch (Discord)</td><td><span class="status"><span class="dot"></span>Live</span></td><td>+12%</td><td>PM</td><td>Scale</td></tr>
+            <tr><td>Pricing A/B (Seed plan)</td><td><span class="status"><span class="dot warn"></span>Review</span></td><td>-3%</td><td>GTM</td><td>Kill</td></tr>
+            <tr><td>SEO topic cluster</td><td><span class="status"><span class="dot"></span>Live</span></td><td>+9%</td><td>Growth</td><td>Keep</td></tr>
+            <tr><td>Founder-led outreach</td><td><span class="status"><span class="dot"></span>Live</span></td><td>+6%</td><td>CEO</td><td>Keep</td></tr>
+          </tbody>
+        </table>
+        <div class="mini">Ritual: Weekly kill/keep/scale with a 30-min review.</div>
+      </div>
+
+      <div class="card">
+        <h2 class="h2">Pipeline snapshot</h2>
+        <table class="table">
+          <thead><tr><th>Stage</th><th>Count</th><th>Conv%</th><th>Velocity</th></tr></thead>
+          <tbody>
+            <tr><td>Qualified</td><td>42</td><td>38%</td><td>7d</td></tr>
+            <tr><td>Demo</td><td>19</td><td>52%</td><td>5d</td></tr>
+            <tr><td>Pilot</td><td>7</td><td>57%</td><td>14d</td></tr>
+            <tr><td>Closed–Won</td><td>3</td><td>—</td><td>—</td></tr>
+          </tbody>
+        </table>
+        <div class="mini">Focus: Improve Demo→Pilot conversion with tighter success criteria.</div>
+      </div>
+    </div>
+
+    <!-- Founder workflow -->
+    <div id="workflow" class="card" style="margin-top:16px;">
+      <h2 class="h2">Founder operating cadence</h2>
+      <table class="table">
+        <thead><tr><th>Ritual</th><th>Frequency</th><th>Artifact</th><th>Outcome</th></tr></thead>
+        <tbody>
+          <tr><td>Weekly Experiment Review</td><td>Weekly</td><td>GTM Journal</td><td>Kill/Keep/Scale decisions</td></tr>
+          <tr><td>Hiring Pipeline Standup</td><td>Twice weekly</td><td>Scorecard + Funnel</td><td>Shortlist quality ↑</td></tr>
+          <tr><td>Investor Update</td><td>Bi-weekly</td><td>Traction dashboard</td><td>Narrative clarity</td></tr>
+        </tbody>
+      </table>
+      <div class="mini">Keep total founder lift under 2 hours for onboarding.</div>
+    </div>
+
+    <!-- Pilot terms -->
+    <div id="pilot" class="card" style="margin-top:16px;">
+      <h2 class="h2">Pilot terms</h2>
+      <ul>
+        <li><strong>Scope:</strong> 2 portfolio companies; GTM + hiring + fundraising modules.</li>
+        <li><strong>Duration:</strong> 4 weeks.</li>
+        <li><strong>Success metric:</strong> ≥15% activation uplift or ≥25% hiring cycle reduction.</li>
+        <li><strong>Engagement:</strong> Outcome-based; extend via rev-share or per-portfolio pricing.</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://calendly.com/your-link">Book 20-min walkthrough</a>
+        <a class="btn btn-outline" href="#interactive">Preview demo</a>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">© 2025 PROHUMAN DIGITAL • “Mapping the Future of Digital Intelligence” • Contact: b.amit@deaninfotech.com</div>
+  </div>
+</body>
+</html>
